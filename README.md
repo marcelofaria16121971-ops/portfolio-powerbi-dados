@@ -46,3 +46,12 @@ Análise de pipeline comercial, conversão por etapa do funil, desempenho por ve
 Desenvolvimento de consultas analíticas complexas diretamente em banco relacional SQLite via Python/Google Colab, respondendo a perguntas estratégicas de crescimento, recorrência e concentração de receita.
 * **Técnicas aplicadas:** **CTEs (`WITH`)** encadeadas, **Window Functions** de ranking (`DENSE_RANK() OVER (PARTITION BY...)`), comparação temporal (`LAG()`, `ROW_NUMBER()`), acumulados (`SUM() OVER()`), cálculo de LTV e **Curva ABC (Pareto 80/20)**.
 * **Arquivos do projeto:** Script [`analise_avancada_ecommerce.sql`](SQL/analise_avancada_ecommerce.sql) e Notebook [`Projeto_SQL_Avancado_Ecommerce.ipynb`](SQL/Projeto_SQL_Avancado_Ecommerce.ipynb)
+
+---
+
+## 6. 🐍 Projeto de Python (EDA): Limpeza de Dados Sujos, Tratamento de Outliers & Visualização
+Pipeline completo de Análise Exploratória de Dados (*Exploratory Data Analysis*) utilizando Python no Google Colab para diagnosticar, higienizar e extrair insights visuais de uma base de varejo com inconsistências reais.
+* **Técnicas aplicadas:** Diagnóstico de qualidade (`info`, `isnull`, `duplicated`), padronização de strings e moedas, imputação pela mediana, detecção e remoção estatística de *outliers* via **Método IQR (Intervalo Interquartil)**, *Feature Engineering* e painel visual com **Matplotlib & Seaborn**.
+* **Arquivos do projeto:** Notebook [`Projeto_Python_EDA_Varejo.ipynb`](Python%20EDA/Projeto_Python_EDA_Varejo.ipynb) e Base Limpa [`vendas_varejo_limpo.csv`](Python%20EDA/vendas_varejo_limpo.csv)
+
+![Análise Exploratória Python EDA](Python%20EDA/eda_varejo_graficos.png)
