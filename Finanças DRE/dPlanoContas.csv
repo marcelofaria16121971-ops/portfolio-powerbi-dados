@@ -1,0 +1,10 @@
+﻿ID_Conta;Grupo_DRE;Subgrupo;Tipo;Ordem
+C01;1. Receita Bruta;Venda de Produtos;Receita;1
+C02;1. Receita Bruta;Prestação de Serviços;Receita;2
+C03;2. Deduções;Impostos sobre Vendas;Despesa;3
+C04;3. Custos Variáveis;Matéria-Prima e Insumos;Despesa;4
+C05;3. Custos Variáveis;Frete e Logística;Despesa;5
+C06;4. Despesas Fixas;Folha de Pagamento;Despesa;6
+C07;4. Despesas Fixas;Marketing e Vendas;Despesa;7
+C08;4. Despesas Fixas;Aluguel e Infraestrutura;Despesa;8
+C09;4. Despesas Fixas;Software e TI;Despesa;9

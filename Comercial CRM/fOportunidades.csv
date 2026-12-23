@@ -1,0 +1,321 @@
+﻿id_oportunidade;data_criacao;id_vendedor;canal_origem;etapa_funil;valor_proposta
+OPP-2001;2026-03-17;V05;Outbound;3. Proposta Enviada;7585,87
+OPP-2002;2026-04-02;V03;Inbound (Site);2. Qualificação;5499,37
+OPP-2003;2026-09-19;V03;Indicação;1. Prospecção;3514,61
+OPP-2004;2026-10-08;V02;Outbound;6. Fechado Perdido;18364,02
+OPP-2005;2026-02-22;V05;Outbound;5. Fechado Ganho;13798,63
+OPP-2006;2026-10-02;V04;Outbound;3. Proposta Enviada;27343,89
+OPP-2007;2026-09-05;V03;Outbound;5. Fechado Ganho;12561,55
+OPP-2008;2026-11-29;V03;Inbound (Site);1. Prospecção;20007,69
+OPP-2009;2026-09-26;V04;Inbound (Site);6. Fechado Perdido;17082,21
+OPP-2010;2026-09-25;V04;Inbound (Site);2. Qualificação;14003,81
+OPP-2011;2026-01-06;V04;Outbound;6. Fechado Perdido;7555,9
+OPP-2012;2026-07-14;V04;Indicação;2. Qualificação;7621,36
+OPP-2013;2026-10-01;V02;Indicação;3. Proposta Enviada;59005,16
+OPP-2014;2026-10-27;V04;Indicação;3. Proposta Enviada;4130,68
+OPP-2015;2026-08-09;V05;Inbound (Site);5. Fechado Ganho;17668,78
+OPP-2016;2026-11-01;V01;Inbound (Site);4. Negociação;24887,59
+OPP-2017;2026-03-08;V01;Indicação;6. Fechado Perdido;19326,79
+OPP-2018;2026-09-22;V03;Eventos;5. Fechado Ganho;22754,39
+OPP-2019;2026-11-28;V04;Outbound;5. Fechado Ganho;24577,59
+OPP-2020;2026-08-06;V05;Indicação;1. Prospecção;21240,15
+OPP-2021;2026-05-15;V05;Indicação;3. Proposta Enviada;27292,8
+OPP-2022;2026-01-19;V03;Inbound (Site);4. Negociação;16068,32
+OPP-2023;2026-08-23;V03;Outbound;3. Proposta Enviada;3785,73
+OPP-2024;2026-08-23;V04;Outbound;4. Negociação;25689,16
+OPP-2025;2026-11-27;V04;Inbound (Site);5. Fechado Ganho;26571,34
+OPP-2026;2026-03-07;V02;Outbound;2. Qualificação;43588,18
+OPP-2027;2026-12-10;V04;Indicação;6. Fechado Perdido;8461,01
+OPP-2028;2026-08-23;V02;Eventos;4. Negociação;14959,01
+OPP-2029;2026-04-30;V03;Inbound (Site);2. Qualificação;13677,69
+OPP-2030;2026-06-18;V03;Outbound;3. Proposta Enviada;13435,28
+OPP-2031;2026-04-10;V03;Outbound;2. Qualificação;11080,07
+OPP-2032;2026-09-29;V01;Inbound (Site);3. Proposta Enviada;22473,18
+OPP-2033;2026-03-26;V01;Inbound (Site);4. Negociação;16440,96
+OPP-2034;2026-08-16;V04;Eventos;6. Fechado Perdido;4286,97
+OPP-2035;2026-08-10;V02;Eventos;2. Qualificação;38263,27
+OPP-2036;2026-07-07;V04;Inbound (Site);2. Qualificação;5021,33
+OPP-2037;2026-07-21;V05;Inbound (Site);5. Fechado Ganho;18807,65
+OPP-2038;2026-07-10;V01;Inbound (Site);5. Fechado Ganho;16590,9
+OPP-2039;2026-05-31;V04;Inbound (Site);1. Prospecção;11148,97
+OPP-2040;2026-05-12;V01;Outbound;1. Prospecção;47383,45
+OPP-2041;2026-06-04;V03;Outbound;5. Fechado Ganho;11526,66
+OPP-2042;2026-04-26;V04;Outbound;5. Fechado Ganho;7373,87
+OPP-2043;2026-09-15;V02;Indicação;4. Negociação;64786,46
+OPP-2044;2026-08-25;V03;Inbound (Site);6. Fechado Perdido;7717,68
+OPP-2045;2026-02-27;V03;Indicação;5. Fechado Ganho;24408,11
+OPP-2046;2026-04-18;V03;Outbound;5. Fechado Ganho;26390,87
+OPP-2047;2026-12-08;V01;Outbound;1. Prospecção;45819,6
+OPP-2048;2026-06-14;V05;Inbound (Site);3. Proposta Enviada;8606,73
+OPP-2049;2026-05-19;V04;Indicação;4. Negociação;12161,72
+OPP-2050;2026-01-26;V04;Inbound (Site);3. Proposta Enviada;15720,35
+OPP-2051;2026-09-25;V05;Outbound;6. Fechado Perdido;15168,55
+OPP-2052;2026-11-17;V01;Outbound;5. Fechado Ganho;40883,52
+OPP-2053;2026-06-25;V01;Eventos;4. Negociação;10485,41
+OPP-2054;2026-08-25;V05;Eventos;6. Fechado Perdido;25087,35
+OPP-2055;2026-07-11;V05;Indicação;3. Proposta Enviada;17307,31
+OPP-2056;2026-06-14;V05;Inbound (Site);2. Qualificação;7772,78
+OPP-2057;2026-02-27;V01;Outbound;2. Qualificação;30497,41
+OPP-2058;2026-12-12;V02;Inbound (Site);4. Negociação;43055,41
+OPP-2059;2026-10-04;V02;Indicação;2. Qualificação;58010,27
+OPP-2060;2026-01-30;V05;Indicação;1. Prospecção;10412,75
+OPP-2061;2026-11-13;V05;Outbound;6. Fechado Perdido;5039,85
+OPP-2062;2026-05-27;V04;Inbound (Site);2. Qualificação;25165,43
+OPP-2063;2026-03-08;V03;Eventos;1. Prospecção;14639,95
+OPP-2064;2026-07-03;V02;Inbound (Site);5. Fechado Ganho;9738,51
+OPP-2065;2026-09-25;V03;Indicação;3. Proposta Enviada;6176,51
+OPP-2066;2026-09-23;V05;Inbound (Site);2. Qualificação;14431,63
+OPP-2067;2026-11-08;V03;Inbound (Site);4. Negociação;18935,75
+OPP-2068;2026-05-29;V02;Inbound (Site);6. Fechado Perdido;26408,52
+OPP-2069;2026-08-21;V02;Inbound (Site);3. Proposta Enviada;12472,01
+OPP-2070;2026-05-13;V01;Inbound (Site);1. Prospecção;47244,49
+OPP-2071;2026-05-02;V02;Indicação;2. Qualificação;21667,88
+OPP-2072;2026-07-12;V05;Indicação;5. Fechado Ganho;18956,76
+OPP-2073;2026-03-21;V05;Outbound;4. Negociação;13490,0
+OPP-2074;2026-08-12;V01;Inbound (Site);2. Qualificação;27487,14
+OPP-2075;2026-08-10;V04;Indicação;1. Prospecção;7383,26
+OPP-2076;2026-08-14;V04;Outbound;5. Fechado Ganho;7330,05
+OPP-2077;2026-07-03;V05;Inbound (Site);1. Prospecção;25167,01
+OPP-2078;2026-11-25;V02;Outbound;5. Fechado Ganho;36559,27
+OPP-2079;2026-06-13;V02;Eventos;5. Fechado Ganho;9511,14
+OPP-2080;2026-02-06;V02;Outbound;4. Negociação;40681,92
+OPP-2081;2026-03-10;V05;Eventos;4. Negociação;18648,49
+OPP-2082;2026-01-16;V04;Inbound (Site);6. Fechado Perdido;9849,03
+OPP-2083;2026-08-07;V03;Inbound (Site);1. Prospecção;18456,35
+OPP-2084;2026-04-29;V02;Inbound (Site);3. Proposta Enviada;46851,98
+OPP-2085;2026-03-20;V05;Indicação;1. Prospecção;11708,42
+OPP-2086;2026-06-17;V05;Inbound (Site);5. Fechado Ganho;27189,51
+OPP-2087;2026-02-09;V03;Inbound (Site);5. Fechado Ganho;27762,63
+OPP-2088;2026-07-06;V05;Indicação;5. Fechado Ganho;8964,92
+OPP-2089;2026-03-07;V01;Outbound;5. Fechado Ganho;29530,55
+OPP-2090;2026-06-30;V05;Inbound (Site);3. Proposta Enviada;25388,08
+OPP-2091;2026-10-15;V03;Eventos;6. Fechado Perdido;5282,17
+OPP-2092;2026-05-28;V03;Outbound;6. Fechado Perdido;15325,64
+OPP-2093;2026-02-26;V01;Indicação;2. Qualificação;39561,07
+OPP-2094;2026-07-09;V05;Inbound (Site);5. Fechado Ganho;26273,23
+OPP-2095;2026-08-13;V05;Inbound (Site);4. Negociação;21425,89
+OPP-2096;2026-09-14;V04;Indicação;1. Prospecção;20200,75
+OPP-2097;2026-10-14;V02;Indicação;3. Proposta Enviada;30609,14
+OPP-2098;2026-05-20;V05;Inbound (Site);1. Prospecção;8830,7
+OPP-2099;2026-11-27;V04;Eventos;3. Proposta Enviada;8917,13
+OPP-2100;2026-07-05;V04;Indicação;5. Fechado Ganho;5087,52
+OPP-2101;2026-06-26;V03;Inbound (Site);2. Qualificação;5779,94
+OPP-2102;2026-11-17;V02;Indicação;3. Proposta Enviada;50235,51
+OPP-2103;2026-07-13;V03;Outbound;5. Fechado Ganho;17584,22
+OPP-2104;2026-05-01;V01;Eventos;3. Proposta Enviada;57510,15
+OPP-2105;2026-06-02;V05;Inbound (Site);1. Prospecção;4079,0
+OPP-2106;2026-08-19;V04;Outbound;6. Fechado Perdido;4844,91
+OPP-2107;2026-05-27;V01;Outbound;1. Prospecção;20358,12
+OPP-2108;2026-01-16;V03;Eventos;5. Fechado Ganho;25528,95
+OPP-2109;2026-01-12;V04;Inbound (Site);1. Prospecção;5668,9
+OPP-2110;2026-02-01;V02;Inbound (Site);5. Fechado Ganho;21075,5
+OPP-2111;2026-05-29;V03;Inbound (Site);6. Fechado Perdido;20454,04
+OPP-2112;2026-02-19;V05;Inbound (Site);3. Proposta Enviada;20118,28
+OPP-2113;2026-11-03;V03;Eventos;6. Fechado Perdido;21142,99
+OPP-2114;2026-01-09;V02;Inbound (Site);1. Prospecção;39440,51
+OPP-2115;2026-08-31;V01;Inbound (Site);3. Proposta Enviada;35381,09
+OPP-2116;2026-10-14;V01;Outbound;4. Negociação;63285,12
+OPP-2117;2026-11-11;V01;Indicação;1. Prospecção;31644,71
+OPP-2118;2026-01-27;V05;Indicação;5. Fechado Ganho;27915,92
+OPP-2119;2026-03-30;V02;Outbound;6. Fechado Perdido;29537,48
+OPP-2120;2026-09-21;V03;Inbound (Site);1. Prospecção;9868,29
+OPP-2121;2026-03-17;V02;Inbound (Site);5. Fechado Ganho;28415,27
+OPP-2122;2026-09-29;V03;Indicação;4. Negociação;16004,09
+OPP-2123;2026-04-26;V03;Outbound;6. Fechado Perdido;13087,07
+OPP-2124;2026-03-11;V05;Indicação;3. Proposta Enviada;18507,74
+OPP-2125;2026-11-06;V04;Outbound;6. Fechado Perdido;27511,57
+OPP-2126;2026-11-08;V03;Outbound;3. Proposta Enviada;5275,05
+OPP-2127;2026-04-20;V04;Indicação;3. Proposta Enviada;10448,99
+OPP-2128;2026-11-30;V04;Indicação;6. Fechado Perdido;14483,67
+OPP-2129;2026-02-26;V05;Inbound (Site);1. Prospecção;27500,81
+OPP-2130;2026-04-25;V03;Inbound (Site);2. Qualificação;9003,64
+OPP-2131;2026-01-12;V03;Inbound (Site);1. Prospecção;6470,68
+OPP-2132;2026-07-18;V01;Outbound;5. Fechado Ganho;59116,94
+OPP-2133;2026-10-08;V05;Inbound (Site);6. Fechado Perdido;7807,23
+OPP-2134;2026-11-26;V05;Inbound (Site);2. Qualificação;3795,12
+OPP-2135;2026-03-23;V02;Inbound (Site);3. Proposta Enviada;58970,38
+OPP-2136;2026-05-05;V02;Outbound;3. Proposta Enviada;53566,39
+OPP-2137;2026-03-06;V03;Inbound (Site);4. Negociação;26021,81
+OPP-2138;2026-07-03;V01;Inbound (Site);6. Fechado Perdido;42044,85
+OPP-2139;2026-03-23;V02;Outbound;3. Proposta Enviada;51317,46
+OPP-2140;2026-01-11;V03;Outbound;5. Fechado Ganho;9310,92
+OPP-2141;2026-10-05;V03;Outbound;5. Fechado Ganho;16302,84
+OPP-2142;2026-02-01;V01;Inbound (Site);4. Negociação;50032,1
+OPP-2143;2026-01-29;V02;Indicação;3. Proposta Enviada;38514,13
+OPP-2144;2026-08-25;V04;Outbound;4. Negociação;11877,61
+OPP-2145;2026-08-28;V02;Inbound (Site);1. Prospecção;39791,31
+OPP-2146;2026-08-18;V04;Inbound (Site);2. Qualificação;19147,93
+OPP-2147;2026-06-03;V05;Inbound (Site);4. Negociação;26342,3
+OPP-2148;2026-11-18;V04;Indicação;3. Proposta Enviada;24270,44
+OPP-2149;2026-09-04;V01;Inbound (Site);1. Prospecção;12573,32
+OPP-2150;2026-03-20;V02;Indicação;5. Fechado Ganho;40831,91
+OPP-2151;2026-03-07;V01;Eventos;5. Fechado Ganho;35972,68
+OPP-2152;2026-10-31;V02;Inbound (Site);4. Negociação;23958,81
+OPP-2153;2026-08-17;V04;Indicação;6. Fechado Perdido;13635,91
+OPP-2154;2026-11-20;V01;Inbound (Site);4. Negociação;42805,34
+OPP-2155;2026-09-20;V04;Inbound (Site);4. Negociação;11016,05
+OPP-2156;2026-05-22;V02;Eventos;3. Proposta Enviada;39270,38
+OPP-2157;2026-11-19;V02;Outbound;3. Proposta Enviada;13008,48
+OPP-2158;2026-02-11;V03;Outbound;5. Fechado Ganho;14829,16
+OPP-2159;2026-08-28;V01;Outbound;3. Proposta Enviada;56491,47
+OPP-2160;2026-03-21;V03;Inbound (Site);6. Fechado Perdido;26458,51
+OPP-2161;2026-11-28;V04;Indicação;6. Fechado Perdido;24045,72
+OPP-2162;2026-08-05;V04;Inbound (Site);5. Fechado Ganho;7091,4
+OPP-2163;2026-04-03;V02;Indicação;2. Qualificação;59748,37
+OPP-2164;2026-01-27;V03;Outbound;3. Proposta Enviada;18602,54
+OPP-2165;2026-11-09;V01;Eventos;4. Negociação;59275,75
+OPP-2166;2026-03-12;V03;Outbound;5. Fechado Ganho;13788,2
+OPP-2167;2026-06-10;V04;Outbound;3. Proposta Enviada;22850,63
+OPP-2168;2026-02-11;V03;Indicação;5. Fechado Ganho;22714,93
+OPP-2169;2026-09-15;V03;Inbound (Site);5. Fechado Ganho;21598,66
+OPP-2170;2026-05-02;V05;Indicação;5. Fechado Ganho;24919,14
+OPP-2171;2026-07-07;V04;Outbound;1. Prospecção;14425,01
+OPP-2172;2026-12-02;V05;Indicação;4. Negociação;8731,28
+OPP-2173;2026-10-23;V03;Indicação;1. Prospecção;20348,71
+OPP-2174;2026-11-30;V04;Inbound (Site);4. Negociação;7539,94
+OPP-2175;2026-08-10;V02;Outbound;2. Qualificação;61995,15
+OPP-2176;2026-04-18;V01;Indicação;4. Negociação;22592,89
+OPP-2177;2026-05-17;V04;Eventos;6. Fechado Perdido;25968,76
+OPP-2178;2026-10-18;V02;Outbound;5. Fechado Ganho;51961,06
+OPP-2179;2026-10-28;V05;Eventos;3. Proposta Enviada;5606,17
+OPP-2180;2026-04-24;V05;Inbound (Site);3. Proposta Enviada;27621,03
+OPP-2181;2026-02-28;V01;Inbound (Site);5. Fechado Ganho;57584,09
+OPP-2182;2026-07-25;V01;Indicação;5. Fechado Ganho;50422,23
+OPP-2183;2026-09-05;V01;Outbound;1. Prospecção;14513,24
+OPP-2184;2026-01-21;V02;Outbound;6. Fechado Perdido;34544,91
+OPP-2185;2026-06-05;V03;Outbound;1. Prospecção;6521,43
+OPP-2186;2026-06-30;V05;Indicação;2. Qualificação;25871,15
+OPP-2187;2026-02-22;V02;Inbound (Site);2. Qualificação;8746,38
+OPP-2188;2026-12-12;V01;Inbound (Site);6. Fechado Perdido;39766,41
+OPP-2189;2026-08-16;V01;Inbound (Site);6. Fechado Perdido;25076,97
+OPP-2190;2026-11-18;V03;Inbound (Site);5. Fechado Ganho;22994,55
+OPP-2191;2026-05-28;V05;Outbound;2. Qualificação;12443,15
+OPP-2192;2026-07-17;V03;Outbound;1. Prospecção;14332,22
+OPP-2193;2026-09-25;V03;Indicação;4. Negociação;6881,01
+OPP-2194;2026-06-15;V02;Outbound;6. Fechado Perdido;23432,45
+OPP-2195;2026-01-12;V04;Inbound (Site);1. Prospecção;23994,72
+OPP-2196;2026-11-28;V03;Inbound (Site);2. Qualificação;15637,7
+OPP-2197;2026-04-06;V03;Inbound (Site);5. Fechado Ganho;25186,51
+OPP-2198;2026-06-18;V03;Inbound (Site);1. Prospecção;27066,23
+OPP-2199;2026-09-24;V02;Indicação;3. Proposta Enviada;8741,11
+OPP-2200;2026-10-16;V05;Outbound;5. Fechado Ganho;24911,1
+OPP-2201;2026-08-26;V05;Indicação;6. Fechado Perdido;11545,43
+OPP-2202;2026-10-24;V04;Outbound;3. Proposta Enviada;23766,36
+OPP-2203;2026-12-12;V02;Indicação;4. Negociação;57080,88
+OPP-2204;2026-05-12;V03;Inbound (Site);1. Prospecção;25363,81
+OPP-2205;2026-02-13;V01;Outbound;4. Negociação;23314,61
+OPP-2206;2026-08-27;V01;Outbound;3. Proposta Enviada;15943,3
+OPP-2207;2026-08-07;V05;Outbound;1. Prospecção;7291,98
+OPP-2208;2026-02-14;V05;Inbound (Site);5. Fechado Ganho;23376,36
+OPP-2209;2026-03-21;V01;Inbound (Site);4. Negociação;36355,5
+OPP-2210;2026-10-18;V05;Indicação;1. Prospecção;9592,1
+OPP-2211;2026-11-09;V04;Inbound (Site);4. Negociação;18827,45
+OPP-2212;2026-07-13;V02;Outbound;6. Fechado Perdido;31049,75
+OPP-2213;2026-07-16;V04;Inbound (Site);1. Prospecção;26965,68
+OPP-2214;2026-09-28;V02;Inbound (Site);5. Fechado Ganho;11890,23
+OPP-2215;2026-08-24;V01;Outbound;3. Proposta Enviada;49127,37
+OPP-2216;2026-09-11;V05;Inbound (Site);3. Proposta Enviada;15093,87
+OPP-2217;2026-12-07;V03;Outbound;2. Qualificação;24038,24
+OPP-2218;2026-03-18;V02;Inbound (Site);4. Negociação;43529,96
+OPP-2219;2026-04-18;V01;Outbound;5. Fechado Ganho;48180,76
+OPP-2220;2026-04-22;V03;Outbound;2. Qualificação;4944,13
+OPP-2221;2026-04-15;V02;Inbound (Site);2. Qualificação;13876,34
+OPP-2222;2026-03-02;V05;Outbound;6. Fechado Perdido;22750,34
+OPP-2223;2026-06-02;V03;Indicação;2. Qualificação;21305,62
+OPP-2224;2026-09-29;V01;Inbound (Site);5. Fechado Ganho;59491,74
+OPP-2225;2026-10-19;V05;Indicação;6. Fechado Perdido;19747,94
+OPP-2226;2026-09-11;V02;Inbound (Site);6. Fechado Perdido;40372,88
+OPP-2227;2026-11-28;V01;Eventos;1. Prospecção;18978,14
+OPP-2228;2026-04-17;V02;Inbound (Site);6. Fechado Perdido;50468,68
+OPP-2229;2026-11-01;V03;Inbound (Site);4. Negociação;17016,93
+OPP-2230;2026-02-12;V02;Inbound (Site);5. Fechado Ganho;49311,71
+OPP-2231;2026-08-02;V05;Outbound;4. Negociação;19541,38
+OPP-2232;2026-11-11;V04;Outbound;3. Proposta Enviada;8823,99
+OPP-2233;2026-05-25;V03;Inbound (Site);6. Fechado Perdido;24867,54
+OPP-2234;2026-02-02;V03;Indicação;6. Fechado Perdido;27948,35
+OPP-2235;2026-10-03;V05;Indicação;3. Proposta Enviada;14994,53
+OPP-2236;2026-12-10;V02;Indicação;6. Fechado Perdido;13226,86
+OPP-2237;2026-06-11;V03;Indicação;2. Qualificação;14682,77
+OPP-2238;2026-07-16;V05;Eventos;5. Fechado Ganho;4052,33
+OPP-2239;2026-05-24;V01;Eventos;1. Prospecção;30322,92
+OPP-2240;2026-07-21;V05;Eventos;5. Fechado Ganho;5235,28
+OPP-2241;2026-08-18;V03;Inbound (Site);6. Fechado Perdido;25593,1
+OPP-2242;2026-03-08;V03;Inbound (Site);6. Fechado Perdido;13039,51
+OPP-2243;2026-11-13;V02;Inbound (Site);5. Fechado Ganho;10675,89
+OPP-2244;2026-01-09;V03;Inbound (Site);2. Qualificação;23655,14
+OPP-2245;2026-01-24;V01;Eventos;6. Fechado Perdido;37540,84
+OPP-2246;2026-12-08;V02;Outbound;2. Qualificação;37369,13
+OPP-2247;2026-05-04;V03;Indicação;2. Qualificação;8611,01
+OPP-2248;2026-04-12;V04;Outbound;1. Prospecção;17502,16
+OPP-2249;2026-05-21;V03;Inbound (Site);3. Proposta Enviada;6237,87
+OPP-2250;2026-02-13;V02;Eventos;6. Fechado Perdido;54142,42
+OPP-2251;2026-02-11;V02;Inbound (Site);5. Fechado Ganho;31281,83
+OPP-2252;2026-02-10;V02;Inbound (Site);5. Fechado Ganho;38358,34
+OPP-2253;2026-04-28;V05;Outbound;5. Fechado Ganho;27786,88
+OPP-2254;2026-11-23;V05;Inbound (Site);4. Negociação;25662,84
+OPP-2255;2026-10-20;V03;Indicação;5. Fechado Ganho;24612,32
+OPP-2256;2026-03-04;V04;Inbound (Site);5. Fechado Ganho;24264,54
+OPP-2257;2026-06-23;V05;Inbound (Site);3. Proposta Enviada;20436,79
+OPP-2258;2026-08-27;V04;Eventos;5. Fechado Ganho;6965,13
+OPP-2259;2026-06-11;V02;Eventos;3. Proposta Enviada;15345,58
+OPP-2260;2026-01-16;V02;Inbound (Site);1. Prospecção;55431,65
+OPP-2261;2026-01-21;V03;Inbound (Site);2. Qualificação;27529,65
+OPP-2262;2026-11-26;V05;Inbound (Site);3. Proposta Enviada;22496,13
+OPP-2263;2026-11-19;V01;Inbound (Site);1. Prospecção;62890,54
+OPP-2264;2026-07-19;V05;Inbound (Site);2. Qualificação;5562,74
+OPP-2265;2026-01-21;V04;Indicação;5. Fechado Ganho;10524,09
+OPP-2266;2026-05-04;V01;Inbound (Site);5. Fechado Ganho;11301,47
+OPP-2267;2026-09-12;V05;Inbound (Site);6. Fechado Perdido;14148,96
+OPP-2268;2026-05-18;V05;Inbound (Site);5. Fechado Ganho;3553,09
+OPP-2269;2026-01-30;V03;Inbound (Site);5. Fechado Ganho;20082,38
+OPP-2270;2026-02-12;V04;Outbound;3. Proposta Enviada;13654,53
+OPP-2271;2026-05-14;V03;Indicação;5. Fechado Ganho;8519,24
+OPP-2272;2026-12-07;V03;Eventos;2. Qualificação;9831,49
+OPP-2273;2026-03-29;V05;Inbound (Site);1. Prospecção;26590,4
+OPP-2274;2026-03-03;V03;Indicação;2. Qualificação;10798,8
+OPP-2275;2026-10-12;V05;Indicação;2. Qualificação;8008,98
+OPP-2276;2026-03-17;V04;Inbound (Site);4. Negociação;14830,25
+OPP-2277;2026-03-24;V05;Outbound;2. Qualificação;22414,92
+OPP-2278;2026-07-04;V03;Eventos;4. Negociação;22919,95
+OPP-2279;2026-06-06;V04;Inbound (Site);6. Fechado Perdido;22913,43
+OPP-2280;2026-01-13;V04;Inbound (Site);4. Negociação;9188,5
+OPP-2281;2026-12-14;V05;Outbound;4. Negociação;9724,84
+OPP-2282;2026-10-05;V01;Outbound;6. Fechado Perdido;8662,37
+OPP-2283;2026-10-20;V03;Eventos;3. Proposta Enviada;20374,55
+OPP-2284;2026-04-02;V03;Inbound (Site);6. Fechado Perdido;15012,67
+OPP-2285;2026-07-25;V04;Indicação;1. Prospecção;20561,62
+OPP-2286;2026-10-20;V01;Indicação;6. Fechado Perdido;37509,56
+OPP-2287;2026-04-17;V05;Inbound (Site);1. Prospecção;4964,46
+OPP-2288;2026-04-20;V02;Inbound (Site);4. Negociação;53633,44
+OPP-2289;2026-05-07;V03;Inbound (Site);1. Prospecção;6105,5
+OPP-2290;2026-09-25;V01;Eventos;6. Fechado Perdido;48416,45
+OPP-2291;2026-09-12;V04;Outbound;5. Fechado Ganho;11486,25
+OPP-2292;2026-01-26;V04;Outbound;5. Fechado Ganho;17936,9
+OPP-2293;2026-01-18;V01;Inbound (Site);5. Fechado Ganho;17347,97
+OPP-2294;2026-11-01;V04;Outbound;1. Prospecção;6988,62
+OPP-2295;2026-08-13;V04;Indicação;3. Proposta Enviada;21606,98
+OPP-2296;2026-08-03;V03;Inbound (Site);5. Fechado Ganho;7041,81
+OPP-2297;2026-07-25;V01;Outbound;6. Fechado Perdido;36116,78
+OPP-2298;2026-11-05;V01;Indicação;2. Qualificação;55905,79
+OPP-2299;2026-10-24;V05;Inbound (Site);5. Fechado Ganho;24156,13
+OPP-2300;2026-02-23;V04;Indicação;3. Proposta Enviada;15621,12
+OPP-2301;2026-08-20;V04;Indicação;4. Negociação;3734,86
+OPP-2302;2026-07-09;V02;Eventos;6. Fechado Perdido;64551,6
+OPP-2303;2026-01-25;V05;Indicação;2. Qualificação;14645,32
+OPP-2304;2026-04-01;V04;Outbound;1. Prospecção;25725,81
+OPP-2305;2026-11-25;V02;Inbound (Site);3. Proposta Enviada;18315,69
+OPP-2306;2026-01-18;V04;Outbound;3. Proposta Enviada;13125,52
+OPP-2307;2026-05-29;V02;Inbound (Site);3. Proposta Enviada;13429,91
+OPP-2308;2026-09-22;V02;Inbound (Site);6. Fechado Perdido;56905,22
+OPP-2309;2026-11-03;V04;Inbound (Site);5. Fechado Ganho;27245,53
+OPP-2310;2026-12-02;V02;Indicação;6. Fechado Perdido;33580,32
+OPP-2311;2026-01-05;V04;Inbound (Site);3. Proposta Enviada;17697,11
+OPP-2312;2026-06-28;V04;Outbound;3. Proposta Enviada;3916,79
+OPP-2313;2026-11-12;V01;Outbound;3. Proposta Enviada;48206,98
+OPP-2314;2026-12-04;V04;Inbound (Site);6. Fechado Perdido;16497,65
+OPP-2315;2026-01-05;V04;Inbound (Site);4. Negociação;4292,42
+OPP-2316;2026-06-14;V05;Outbound;3. Proposta Enviada;5213,89
+OPP-2317;2026-09-03;V02;Eventos;1. Prospecção;30650,6
+OPP-2318;2026-10-16;V02;Indicação;1. Prospecção;26418,45
+OPP-2319;2026-10-25;V03;Inbound (Site);3. Proposta Enviada;15221,16
+OPP-2320;2026-08-26;V05;Indicação;1. Prospecção;6588,56

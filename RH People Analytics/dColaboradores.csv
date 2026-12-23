@@ -1,0 +1,185 @@
+﻿ID_Colaborador;Nome;Genero;ID_Depto;Cargo;Salario;Data_Admissao;Data_Demissao;Motivo_Desligamento
+COL-1001;Rafael Souza Pereira;Masculino;D01;Engenheiro de Software;10372,94;2025-03-17;;
+COL-1002;Beatriz Pereira Pereira;Masculino;D01;Desenvolvedor Pleno;7944,47;2025-03-06;;
+COL-1003;Lucas Gomes Ferreira;Feminino;D01;Engenheiro de Software;11667,99;2025-02-12;2025-10-02;Pedido de Demissão
+COL-1004;Gustavo Oliveira Alves;Masculino;D02;Executivo de Contas;5510,62;2025-01-22;;
+COL-1005;Natália Souza Lima;Masculino;D04;Analista Financeiro;5172,56;2025-01-03;;
+COL-1006;Gustavo Alves Pereira;Feminino;D04;Controller;11259,99;2025-01-03;;
+COL-1007;Larissa Souza Ferreira;Feminino;D04;Controller;10614,29;2025-01-15;;
+COL-1008;Gustavo Pereira Alves;Masculino;D05;Analista de RH;4845,1;2025-03-24;;
+COL-1009;Felipe Lima Silva;Feminino;D02;Executivo de Contas;5021,66;2025-03-30;2025-08-02;Sem Justa Causa
+COL-1010;Pedro Silva Rodrigues;Masculino;D03;Supervisor de Operações;8254,77;2025-01-13;;
+COL-1011;Patrícia Alves Alves;Masculino;D03;Assistente Operacional;3147,37;2025-03-07;;
+COL-1012;Gustavo Oliveira Silva;Masculino;D02;SDR / Pré-Vendas;3514,15;2025-01-10;;
+COL-1013;Larissa Oliveira Alves;Feminino;D03;Assistente Operacional;2665,73;2025-01-16;;
+COL-1014;Beatriz Alves Oliveira;Feminino;D05;Analista de RH;4742,38;2025-01-07;;
+COL-1015;Amanda Souza Gomes;Feminino;D02;SDR / Pré-Vendas;3214,06;2025-01-28;;
+COL-1016;Renata Lima Oliveira;Feminino;D03;Analista de Logística;4435,5;2025-02-21;2025-09-05;Término de Contrato
+COL-1017;Matheus Souza Silva;Feminino;D02;SDR / Pré-Vendas;3672,51;2025-01-04;2025-06-10;Término de Contrato
+COL-1018;Thiago Santos Santos;Feminino;D01;Analista de Dados;6928,36;2025-01-03;;
+COL-1019;Mariana Alves Souza;Feminino;D02;Executivo de Contas;5654,95;2025-01-25;;
+COL-1020;Ana Ferreira Ferreira;Masculino;D01;Analista de Dados;6205,32;2025-03-01;2026-03-29;Sem Justa Causa
+COL-1021;Beatriz Oliveira Gomes;Masculino;D02;Coordenador Comercial;9120,99;2025-02-03;;
+COL-1022;Rafael Santos Pereira;Feminino;D02;Executivo de Contas;5034,05;2025-02-01;;
+COL-1023;Pedro Alves Gomes;Masculino;D03;Analista de Logística;4195,19;2025-02-18;;
+COL-1024;Gabriel Rodrigues Alves;Feminino;D02;Coordenador Comercial;10611,07;2025-02-24;;
+COL-1025;Renata Silva Pereira;Masculino;D03;Assistente Operacional;2581,92;2025-03-31;;
+COL-1026;Natália Santos Santos;Masculino;D03;Analista de Logística;4129,99;2025-03-10;2026-01-25;Pedido de Demissão
+COL-1027;Camila Alves Oliveira;Masculino;D03;Supervisor de Operações;7433,85;2025-01-23;2025-04-15;Término de Contrato
+COL-1028;Rodrigo Ferreira Pereira;Masculino;D03;Assistente Operacional;2991,45;2025-03-06;;
+COL-1029;Patrícia Oliveira Souza;Feminino;D03;Analista de Logística;4939,61;2025-01-31;;
+COL-1030;Mariana Oliveira Lima;Masculino;D02;SDR / Pré-Vendas;3883,92;2025-03-02;;
+COL-1031;Lucas Oliveira Santos;Masculino;D05;Business Partner;8844,45;2025-02-16;2026-01-14;Sem Justa Causa
+COL-1032;Ana Gomes Santos;Feminino;D04;Analista Financeiro;6056,8;2025-02-18;;
+COL-1033;Larissa Alves Gomes;Masculino;D04;Analista Financeiro;5257,09;2025-01-08;;
+COL-1034;Felipe Souza Silva;Feminino;D02;SDR / Pré-Vendas;3823,98;2025-03-29;2026-05-01;Pedido de Demissão
+COL-1035;Rodrigo Lima Gomes;Masculino;D02;SDR / Pré-Vendas;3800,84;2025-02-19;2026-02-24;Pedido de Demissão
+COL-1036;Bruno Rodrigues Silva;Masculino;D02;Executivo de Contas;5330,89;2025-01-07;2026-02-27;Pedido de Demissão
+COL-1037;Pedro Alves Pereira;Masculino;D05;Business Partner;7755,38;2025-01-18;;
+COL-1038;Rodrigo Gomes Alves;Feminino;D01;Desenvolvedor Pleno;9120,66;2025-01-10;;
+COL-1039;Lucas Gomes Gomes;Feminino;D02;SDR / Pré-Vendas;3201,41;2025-03-31;;
+COL-1040;Lucas Alves Rodrigues;Masculino;D02;SDR / Pré-Vendas;3406,37;2025-03-28;2025-12-17;Pedido de Demissão
+COL-1041;Thiago Souza Rodrigues;Feminino;D01;Analista de Dados;6687,84;2025-02-03;;
+COL-1042;Gabriel Alves Gomes;Masculino;D03;Assistente Operacional;2744,02;2025-01-11;;
+COL-1043;Lucas Pereira Rodrigues;Masculino;D03;Supervisor de Operações;8415,12;2025-02-02;;
+COL-1044;Amanda Santos Oliveira;Masculino;D02;Coordenador Comercial;10533,1;2025-01-13;;
+COL-1045;Lucas Pereira Gomes;Feminino;D02;Coordenador Comercial;9564,31;2025-02-05;;
+COL-1046;Camila Gomes Gomes;Feminino;D04;Analista Financeiro;5790,9;2025-02-28;;
+COL-1047;Felipe Pereira Souza;Feminino;D05;Business Partner;7935,71;2025-01-25;;
+COL-1048;Thiago Oliveira Souza;Feminino;D03;Supervisor de Operações;8392,15;2025-02-07;2025-09-22;Sem Justa Causa
+COL-1049;Pedro Lima Silva;Masculino;D02;Executivo de Contas;5166,78;2025-03-01;2025-07-23;Pedido de Demissão
+COL-1050;Matheus Oliveira Lima;Feminino;D05;Assistente de DP;3203,53;2025-01-17;;
+COL-1051;Pedro Lima Souza;Masculino;D03;Supervisor de Operações;8137,77;2025-02-09;2025-05-06;Término de Contrato
+COL-1052;Letícia Gomes Rodrigues;Masculino;D03;Supervisor de Operações;7007,25;2025-03-18;;
+COL-1053;Amanda Silva Ferreira;Feminino;D03;Assistente Operacional;2831,44;2025-01-28;;
+COL-1054;Gabriel Rodrigues Ferreira;Masculino;D02;Executivo de Contas;5836,91;2025-01-18;;
+COL-1055;Felipe Souza Souza;Feminino;D01;Analista de Dados;6545,09;2025-02-09;;
+COL-1056;Rodrigo Alves Oliveira;Feminino;D02;SDR / Pré-Vendas;3172,03;2025-03-14;2026-04-23;Sem Justa Causa
+COL-1057;Pedro Lima Silva;Feminino;D03;Analista de Logística;4908,63;2025-02-14;;
+COL-1058;Felipe Rodrigues Ferreira;Masculino;D05;Assistente de DP;3347,83;2025-02-27;;
+COL-1059;Matheus Silva Silva;Masculino;D03;Supervisor de Operações;6885,35;2025-01-13;;
+COL-1060;Patrícia Pereira Ferreira;Feminino;D03;Assistente Operacional;2697,15;2025-01-09;;
+COL-1061;Natália Rodrigues Lima;Feminino;D02;Coordenador Comercial;9911,37;2025-02-03;;
+COL-1062;Felipe Oliveira Ferreira;Masculino;D03;Supervisor de Operações;8372,44;2025-01-11;;
+COL-1063;Natália Rodrigues Alves;Feminino;D03;Assistente Operacional;3211,81;2025-02-19;;
+COL-1064;Thiago Silva Santos;Feminino;D01;Analista de Dados;6064,28;2025-01-07;;
+COL-1065;Gabriel Rodrigues Ferreira;Masculino;D03;Analista de Logística;4890,37;2025-03-16;;
+COL-1066;Letícia Lima Silva;Masculino;D03;Assistente Operacional;3141,57;2025-02-02;2025-06-21;Pedido de Demissão
+COL-1067;Ana Ferreira Ferreira;Masculino;D02;Executivo de Contas;5444,08;2025-01-06;2025-10-28;Pedido de Demissão
+COL-1068;Patrícia Alves Rodrigues;Masculino;D03;Supervisor de Operações;8345,16;2025-03-06;2026-02-07;Sem Justa Causa
+COL-1069;Natália Oliveira Santos;Feminino;D03;Supervisor de Operações;7482,92;2025-02-21;;
+COL-1070;Beatriz Gomes Pereira;Masculino;D03;Analista de Logística;4925,25;2025-02-23;;
+COL-1071;Bruno Oliveira Lima;Feminino;D03;Supervisor de Operações;7044,28;2025-01-09;2026-03-17;Pedido de Demissão
+COL-1072;Pedro Oliveira Santos;Masculino;D02;Executivo de Contas;4986,05;2025-02-12;2026-05-07;Pedido de Demissão
+COL-1073;Gabriel Lima Gomes;Masculino;D01;Desenvolvedor Pleno;8846,08;2025-03-15;2025-06-14;Sem Justa Causa
+COL-1074;Gustavo Pereira Silva;Feminino;D04;Analista Financeiro;5921,29;2025-02-22;2025-08-12;Término de Contrato
+COL-1075;Letícia Gomes Alves;Masculino;D03;Assistente Operacional;2599,62;2025-02-26;2025-04-14;Sem Justa Causa
+COL-1076;Letícia Santos Gomes;Feminino;D02;Executivo de Contas;5665,94;2025-01-29;2025-12-12;Pedido de Demissão
+COL-1077;Amanda Lima Silva;Feminino;D02;SDR / Pré-Vendas;3745,13;2025-04-20;;
+COL-1078;Beatriz Ferreira Santos;Masculino;D03;Supervisor de Operações;7452,67;2026-09-06;;
+COL-1079;Ana Pereira Ferreira;Masculino;D02;SDR / Pré-Vendas;3304,21;2026-08-06;2026-09-23;Sem Justa Causa
+COL-1080;Matheus Alves Oliveira;Masculino;D02;Coordenador Comercial;10699,09;2026-04-14;;
+COL-1081;Beatriz Ferreira Ferreira;Feminino;D01;Engenheiro de Software;12196,78;2025-07-14;;
+COL-1082;Camila Gomes Oliveira;Masculino;D01;Desenvolvedor Pleno;8154,46;2025-08-14;;
+COL-1083;Amanda Silva Gomes;Masculino;D01;Desenvolvedor Pleno;7835,13;2025-09-17;2026-04-27;Pedido de Demissão
+COL-1084;Gabriel Alves Gomes;Masculino;D02;SDR / Pré-Vendas;3196,71;2025-11-16;;
+COL-1085;Thiago Lima Pereira;Masculino;D03;Supervisor de Operações;8390,06;2025-11-15;;
+COL-1086;Natália Rodrigues Pereira;Masculino;D01;Engenheiro de Software;10288,24;2025-10-24;;
+COL-1087;Camila Lima Rodrigues;Feminino;D01;Analista de Dados;6258,68;2026-01-15;;
+COL-1088;Beatriz Lima Gomes;Feminino;D04;Assistente Contábil;3469,34;2026-09-30;2026-12-06;Pedido de Demissão
+COL-1089;Lucas Lima Silva;Masculino;D02;SDR / Pré-Vendas;3180,1;2025-04-15;;
+COL-1090;Rodrigo Ferreira Ferreira;Feminino;D03;Assistente Operacional;2665,69;2025-01-16;;
+COL-1091;Lucas Souza Alves;Masculino;D05;Analista de RH;4760,14;2026-02-16;;
+COL-1092;Beatriz Ferreira Santos;Masculino;D04;Analista Financeiro;5284,56;2025-06-09;;
+COL-1093;Felipe Pereira Souza;Feminino;D03;Analista de Logística;4437,01;2025-11-21;;
+COL-1094;Ana Oliveira Oliveira;Masculino;D03;Supervisor de Operações;7396,37;2025-01-12;;
+COL-1095;Camila Ferreira Ferreira;Feminino;D02;SDR / Pré-Vendas;3608,89;2025-08-07;;
+COL-1096;Natália Lima Silva;Feminino;D04;Analista Financeiro;6340,18;2025-05-08;2025-09-21;Pedido de Demissão
+COL-1097;Matheus Ferreira Oliveira;Masculino;D05;Business Partner;8809,77;2026-09-06;;
+COL-1098;Letícia Souza Ferreira;Masculino;D02;SDR / Pré-Vendas;3533,73;2026-10-24;;
+COL-1099;Matheus Gomes Souza;Masculino;D03;Supervisor de Operações;7485,68;2026-06-22;;
+COL-1100;Mariana Santos Alves;Feminino;D03;Analista de Logística;4536,61;2025-06-29;2025-09-06;Pedido de Demissão
+COL-1101;Mariana Rodrigues Pereira;Feminino;D03;Supervisor de Operações;7884,11;2025-06-06;2025-09-07;Pedido de Demissão
+COL-1102;Renata Lima Silva;Masculino;D04;Assistente Contábil;3677,7;2026-07-16;;
+COL-1103;Felipe Alves Oliveira;Feminino;D04;Controller;10120,51;2026-03-06;;
+COL-1104;Patrícia Pereira Oliveira;Feminino;D03;Supervisor de Operações;7706,06;2026-05-18;;
+COL-1105;Natália Ferreira Oliveira;Feminino;D01;Analista de Dados;6092,88;2026-10-06;;
+COL-1106;Larissa Oliveira Santos;Feminino;D01;Desenvolvedor Pleno;9179,15;2025-01-09;2025-10-27;Pedido de Demissão
+COL-1107;Camila Ferreira Lima;Masculino;D01;Analista de Dados;6812,3;2025-09-22;2026-02-09;Término de Contrato
+COL-1108;Letícia Souza Souza;Masculino;D01;Engenheiro de Software;10939,69;2025-01-08;;
+COL-1109;Lucas Alves Rodrigues;Feminino;D01;Analista de Dados;6610,03;2026-05-30;;
+COL-1110;Gabriel Souza Gomes;Masculino;D02;Coordenador Comercial;9325,72;2025-09-19;;
+COL-1111;Matheus Santos Rodrigues;Feminino;D05;Business Partner;8574,89;2026-08-17;;
+COL-1112;Letícia Alves Silva;Masculino;D03;Analista de Logística;4491,68;2025-08-26;;
+COL-1113;Matheus Ferreira Ferreira;Masculino;D05;Business Partner;8791,63;2026-09-03;;
+COL-1114;Mariana Santos Rodrigues;Masculino;D02;SDR / Pré-Vendas;3561,37;2025-06-03;;
+COL-1115;Amanda Alves Rodrigues;Feminino;D01;Analista de Dados;6378,42;2025-06-18;2026-03-26;Sem Justa Causa
+COL-1116;Rafael Gomes Silva;Feminino;D02;SDR / Pré-Vendas;3458,03;2025-05-11;2026-06-22;Pedido de Demissão
+COL-1117;Beatriz Oliveira Gomes;Feminino;D04;Assistente Contábil;3205,78;2025-04-24;;
+COL-1118;Camila Oliveira Ferreira;Feminino;D03;Assistente Operacional;2662,94;2025-11-09;2026-01-28;Pedido de Demissão
+COL-1119;Rodrigo Oliveira Souza;Feminino;D02;Executivo de Contas;4968,99;2025-07-21;;
+COL-1120;Matheus Lima Pereira;Masculino;D02;Coordenador Comercial;10047,26;2025-01-26;2025-07-20;Pedido de Demissão
+COL-1121;Amanda Oliveira Ferreira;Masculino;D02;Coordenador Comercial;10744,33;2025-01-18;;
+COL-1122;Thiago Pereira Oliveira;Masculino;D04;Assistente Contábil;3476,94;2025-07-20;2025-11-30;Sem Justa Causa
+COL-1123;Matheus Gomes Gomes;Masculino;D05;Business Partner;8194,89;2025-09-08;2026-09-22;Sem Justa Causa
+COL-1124;Matheus Oliveira Pereira;Masculino;D05;Business Partner;8512,65;2026-01-08;;
+COL-1125;Natália Gomes Alves;Feminino;D03;Supervisor de Operações;7762,27;2025-04-09;;
+COL-1126;Bruno Pereira Gomes;Masculino;D01;Engenheiro de Software;12154,06;2026-06-01;;
+COL-1127;Felipe Santos Silva;Masculino;D03;Assistente Operacional;2844,87;2025-06-20;;
+COL-1128;Felipe Santos Oliveira;Feminino;D01;Analista de Dados;7126,95;2026-04-23;;
+COL-1129;Patrícia Pereira Lima;Masculino;D02;Coordenador Comercial;9881,7;2026-08-01;2026-09-17;Pedido de Demissão
+COL-1130;Natália Souza Santos;Feminino;D01;Analista de Dados;7340,96;2026-08-09;;
+COL-1131;Beatriz Gomes Rodrigues;Masculino;D01;Desenvolvedor Pleno;9396,68;2025-11-16;;
+COL-1132;Bruno Santos Lima;Masculino;D01;Analista de Dados;6951,22;2025-09-01;;
+COL-1133;Larissa Santos Lima;Feminino;D01;Engenheiro de Software;12210,3;2026-06-02;2026-09-01;Pedido de Demissão
+COL-1134;Matheus Oliveira Souza;Masculino;D01;Desenvolvedor Pleno;8515,76;2025-03-04;;
+COL-1135;Pedro Oliveira Ferreira;Masculino;D03;Analista de Logística;4542,42;2025-12-24;2026-05-22;Pedido de Demissão
+COL-1136;Matheus Oliveira Lima;Masculino;D01;Engenheiro de Software;11777,76;2025-09-19;;
+COL-1137;Ana Pereira Ferreira;Feminino;D03;Assistente Operacional;2919,0;2025-02-07;2026-01-01;Pedido de Demissão
+COL-1138;Thiago Santos Pereira;Masculino;D03;Supervisor de Operações;8211,61;2026-07-23;;
+COL-1139;Camila Silva Ferreira;Masculino;D04;Analista Financeiro;5354,65;2026-11-13;;
+COL-1140;Felipe Lima Rodrigues;Masculino;D03;Assistente Operacional;2697,86;2025-05-14;;
+COL-1141;Rodrigo Alves Gomes;Feminino;D02;SDR / Pré-Vendas;3838,6;2025-03-24;;
+COL-1142;Letícia Alves Santos;Feminino;D03;Analista de Logística;4509,69;2025-12-27;2026-08-16;Pedido de Demissão
+COL-1143;Felipe Oliveira Ferreira;Feminino;D01;Analista de Dados;7419,67;2026-02-17;;
+COL-1144;Gabriel Ferreira Souza;Feminino;D03;Supervisor de Operações;7091,17;2026-06-09;;
+COL-1145;Lucas Ferreira Gomes;Feminino;D04;Controller;12010,98;2025-10-13;;
+COL-1146;Pedro Souza Alves;Feminino;D04;Assistente Contábil;3303,64;2026-04-05;;
+COL-1147;Ana Santos Souza;Feminino;D02;Coordenador Comercial;9891,55;2025-06-07;2026-05-05;Pedido de Demissão
+COL-1148;Letícia Souza Ferreira;Feminino;D04;Controller;10024,8;2026-08-28;;
+COL-1149;Gustavo Rodrigues Souza;Feminino;D02;Coordenador Comercial;9421,62;2026-07-25;;
+COL-1150;Gustavo Santos Oliveira;Feminino;D03;Assistente Operacional;3132,65;2025-07-28;;
+COL-1151;Letícia Lima Silva;Feminino;D01;Engenheiro de Software;12257,3;2025-07-19;;
+COL-1152;Amanda Rodrigues Pereira;Masculino;D03;Assistente Operacional;2873,59;2025-07-26;;
+COL-1153;Amanda Souza Souza;Masculino;D02;Coordenador Comercial;10163,57;2026-05-17;;
+COL-1154;Camila Silva Pereira;Feminino;D03;Assistente Operacional;2885,08;2026-08-31;;
+COL-1155;Bruno Lima Silva;Masculino;D04;Assistente Contábil;3297,65;2025-03-30;2025-07-28;Término de Contrato
+COL-1156;Gustavo Ferreira Ferreira;Feminino;D02;SDR / Pré-Vendas;3383,29;2025-01-03;;
+COL-1157;Matheus Silva Souza;Feminino;D02;SDR / Pré-Vendas;3571,82;2025-05-03;;
+COL-1158;Ana Gomes Alves;Masculino;D05;Analista de RH;5195,95;2025-01-10;;
+COL-1159;Rafael Lima Santos;Masculino;D05;Business Partner;8581,46;2025-04-22;;
+COL-1160;Rafael Souza Souza;Masculino;D03;Supervisor de Operações;7903,37;2025-01-15;2025-03-12;Pedido de Demissão
+COL-1161;Felipe Lima Oliveira;Feminino;D05;Analista de RH;4617,06;2026-09-24;;
+COL-1162;Rodrigo Santos Ferreira;Masculino;D02;Executivo de Contas;5373,96;2025-02-05;2025-10-14;Pedido de Demissão
+COL-1163;Amanda Silva Rodrigues;Masculino;D03;Analista de Logística;4298,13;2025-12-31;;
+COL-1164;Natália Silva Oliveira;Masculino;D02;Executivo de Contas;5257,04;2026-08-02;;
+COL-1165;Beatriz Ferreira Alves;Feminino;D03;Assistente Operacional;2807,29;2026-10-06;;
+COL-1166;Camila Rodrigues Silva;Feminino;D03;Assistente Operacional;2691,72;2026-06-11;;
+COL-1167;Gabriel Rodrigues Ferreira;Masculino;D02;Executivo de Contas;5316,59;2026-05-20;;
+COL-1168;Renata Santos Alves;Feminino;D02;Executivo de Contas;5261,26;2025-06-13;;
+COL-1169;Lucas Pereira Pereira;Feminino;D02;Coordenador Comercial;9255,77;2026-09-23;;
+COL-1170;Larissa Lima Silva;Feminino;D03;Analista de Logística;4205,75;2025-10-12;;
+COL-1171;Gustavo Rodrigues Rodrigues;Masculino;D03;Supervisor de Operações;8285,8;2026-09-13;;
+COL-1172;Renata Santos Santos;Feminino;D02;SDR / Pré-Vendas;3158,77;2025-04-30;2026-02-13;Pedido de Demissão
+COL-1173;Lucas Silva Oliveira;Feminino;D01;Analista de Dados;6697,45;2025-09-09;2026-05-28;Sem Justa Causa
+COL-1174;Rafael Pereira Santos;Feminino;D03;Supervisor de Operações;6859,02;2025-11-05;;
+COL-1175;Larissa Alves Pereira;Masculino;D01;Analista de Dados;6643,41;2026-06-02;;
+COL-1176;Gustavo Santos Silva;Masculino;D05;Business Partner;7207,42;2025-05-26;;
+COL-1177;Gustavo Pereira Silva;Feminino;D05;Business Partner;8824,11;2025-01-02;2025-07-07;Pedido de Demissão
+COL-1178;Gabriel Lima Gomes;Feminino;D01;Desenvolvedor Pleno;8143,96;2025-06-11;;
+COL-1179;Patrícia Lima Rodrigues;Masculino;D03;Assistente Operacional;2836,27;2026-05-10;;
+COL-1180;Rodrigo Ferreira Santos;Masculino;D03;Supervisor de Operações;8286,87;2026-10-04;;
+COL-1181;Rafael Lima Rodrigues;Feminino;D02;Coordenador Comercial;9971,11;2026-08-29;;
+COL-1182;Thiago Silva Oliveira;Feminino;D01;Engenheiro de Software;10546,16;2025-01-04;;
+COL-1183;Camila Santos Ferreira;Masculino;D04;Analista Financeiro;5641,69;2025-11-01;;
+COL-1184;Amanda Souza Alves;Masculino;D03;Supervisor de Operações;7695,14;2025-01-22;2026-02-06;Sem Justa Causa
