@@ -33,7 +33,8 @@ Gestão estratégica de pessoas com histórico de 24 meses (2025–2026), acompa
 
 ## 4. 📈 Performance Comercial & Funil de Vendas (CRM)
 Análise de pipeline comercial, conversão por etapa do funil, desempenho por vendedor e origem de leads a partir de banco de dados SQL.
-* **Técnicas aplicadas:** Consultas **SQL** (`INNER JOIN`, `GROUP BY`, `CASE WHEN`), cálculo de *Win Rate %*, *Ticket Médio*, Gráfico de Funil ordenado e segmentações interativas.
+* **Técnicas aplicadas:** Consultas **SQL** (`INNER JOIN`, `GROUP BY`, `CASE WHEN`), cálculo de *Win Rate %*, *Ticket Médio*, Gráfico de Funil ordenado, **Parâmetros de Campo** (seletor dinâmico de métricas) e **Row-Level Security (RLS)**.
+
 * **Arquivos do projeto:** Pastas [`CRM Comercial/`](CRM%20Comercial/) e [`SQL/`](SQL/)
 
 ![Dashboard Comercial CRM](CRM%20Comercial/dashboard_crm.png)
