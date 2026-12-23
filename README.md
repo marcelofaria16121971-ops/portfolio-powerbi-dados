@@ -38,3 +38,10 @@ Análise de pipeline comercial, conversão por etapa do funil, desempenho por ve
 * **Arquivos do projeto:** Pastas [`CRM Comercial/`](CRM%20Comercial/) e [`SQL/`](SQL/)
 
 ![Dashboard Comercial CRM](CRM%20Comercial/dashboard_crm.png)
+
+---
+
+## 5. 🗄️ Projeto de SQL Avançado: Análise de Retenção, Ranking e Curva ABC (E-commerce)
+Desenvolvimento de consultas analíticas complexas diretamente em banco relacional SQLite via Python/Google Colab, respondendo a perguntas estratégicas de crescimento, recorrência e concentração de receita.
+* **Técnicas aplicadas:** **CTEs (`WITH`)** encadeadas, **Window Functions** de ranking (`DENSE_RANK() OVER (PARTITION BY...)`), comparação temporal (`LAG()`, `ROW_NUMBER()`), acumulados (`SUM() OVER()`), cálculo de LTV e **Curva ABC (Pareto 80/20)**.
+* **Arquivos do projeto:** Script [`analise_avancada_ecommerce.sql`](SQL/analise_avancada_ecommerce.sql) e Notebook [`Projeto_SQL_Avancado_Ecommerce.ipynb`](SQL/Projeto_SQL_Avancado_Ecommerce.ipynb)
